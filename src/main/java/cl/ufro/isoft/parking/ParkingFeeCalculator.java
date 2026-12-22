@@ -9,7 +9,6 @@ public class ParkingFeeCalculator {
     public int calculate(int minutes, String vehicleType, boolean weekend) {
         int total = 0;
         int hours = 0;
-        int discount = 0;
         if (minutes < 0 || minutes > 1440) {
             throw new IllegalArgumentException("Minutes must be between 0 and 1440");
         }
